@@ -12,4 +12,4 @@ spec:
   serviceRef:
     name: frontend # route traffic to the awesome-service
     port: 80
-  targetGroupARN: arn:aws:elasticloadbalancing:us-east-1:392782687210:targetgroup/roboshop-tg/2fdf46cfea60b610
+  targetGroupARN: arn:aws:elasticloadbalancing:us-east-1:346882411601:targetgroup/roboshop-tg/59f6b7209dd2af4e
