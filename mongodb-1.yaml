@@ -34,7 +34,7 @@ spec:
       volumes:
       - name: mongodb-storage
         persistentVolumeClaim:
-          claimName: ebs-dynamic
+          claimName: mongodb-pv
 ---
 apiVersion: v1
 kind: Service
