@@ -31,7 +31,7 @@ spec:
       volumes:
       - name: redis-storage
         persistentVolumeClaim:
-          claimName: ebs-dynamic
+          claimName: redis-pvc
 ---
 apiVersion: v1
 kind: Service
