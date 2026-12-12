@@ -47,7 +47,7 @@ spec:
       volumes:
       - name: rabbitmq-storage
         persistentVolumeClaim:
-          claimName:  ebs-dynamic
+          claimName: rabbitmq-pv
 ---
 apiVersion: v1
 kind: Service
