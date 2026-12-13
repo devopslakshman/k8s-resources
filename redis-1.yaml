@@ -31,7 +31,7 @@ spec:
       volumes:
       - name: redis-storage
         persistentVolumeClaim:
-          claimName: efs-redis
+          claimName: edis-pvc
 ---
 apiVersion: v1
 kind: Service
