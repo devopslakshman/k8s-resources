@@ -31,7 +31,7 @@ spec:
       volumes:
       - name: mysql-storage
         persistentVolumeClaim:
-          claimName: mysql-pv
+          claimName: efs-mysql
 ---
 apiVersion: v1
 kind: Service
