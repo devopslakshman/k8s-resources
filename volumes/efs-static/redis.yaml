@@ -18,6 +18,7 @@ apiVersion: v1
 kind: PersistentVolumeClaim
 metadata:
   name: efs-redis
+  namespace: roboshop
 spec:
   accessModes:
     - ReadWriteOnce
@@ -25,4 +26,3 @@ spec:
   resources:
     requests:
       storage: 5Gi
----
