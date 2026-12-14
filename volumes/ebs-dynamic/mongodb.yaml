@@ -5,7 +5,7 @@ metadata:
   namespace: roboshop
 spec:
   accessModes:
-    - ReadWriteMany
+    -  ReadWriteOnce
   storageClassName: roboshop-ebs
   resources:
     requests:
