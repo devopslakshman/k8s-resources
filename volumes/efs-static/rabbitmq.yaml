@@ -12,12 +12,13 @@ spec:
   persistentVolumeReclaimPolicy: Retain
   csi:
     driver: efs.csi.aws.com
-    volumeHandle: fs-04de58a7526a1e533
+    volumeHandle: fs-06779454adf25558d
 ---
 apiVersion: v1
 kind: PersistentVolumeClaim
 metadata:
   name: efs-rabbitmq
+  namespace: roboshop
 spec:
   accessModes:
     - ReadWriteOnce
