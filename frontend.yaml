@@ -116,7 +116,7 @@ spec:
           name: frontend
       containers:
       - name: frontend
-        image: 346882411601.dkr.ecr.us-east-1.amazonaws.com/roboshop/frontend:1.0
+        image: 392782687210.dkr.ecr.us-east-1.amazonaws.com/roboshop/frontend:1.0
         imagePullPolicy: Always
         resources:
           requests:
